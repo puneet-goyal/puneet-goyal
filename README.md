@@ -7,10 +7,10 @@
 ---
 
 ### Connect with Me 🌐
-
-*   **LinkedIn**: [https://in.linkedin.com/in/pungoyal](https://in.linkedin.com/in/pungoyal) 
-*   **Email**: puneetgoyal18@gmail.com ✉️
-
+<p>
+    <a href="https://in.linkedin.com/in/pungoyal"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+    <a href="mailto:puneetgoyal18@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+</p>
 ---
 
 ### Summary 🚀
